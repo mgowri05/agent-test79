@@ -1,9 +1,9 @@
 apiVersion: v2
-name: agent-svc
+name: agent-test79
 description: Helm Chart for Asato Agent application
 type: application
-version: 0.1.0
+version: 0.0.1
 appVersion: "1.0.0"
 maintainers:
-  - name: Asato Corporation
+  - name: agent-test79
     email: support@asato.ai

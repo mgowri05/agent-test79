@@ -2,8 +2,8 @@ TOPDIR := $(shell git rev-parse --show-toplevel)
 TOOLCHAIN_DIR := $(TOPDIR)/toolchain
 
 ## APP_NAME is mandatory
-APP_NAME := agent-svc
-VERSION_PREFIX := v0.0.2
+APP_NAME := agent-test79
+VERSION_PREFIX := 0.0.1
 VERSION := $(VERSION_PREFIX)-$(shell git -C $(TOPDIR) rev-parse --short HEAD)$(shell git -C $(TOPDIR) diff --quiet || echo '-dirty')
 
 # Set the directory where the Dockerfile is located
